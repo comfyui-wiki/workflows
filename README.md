@@ -1,3 +1,5 @@
+
+
 # ComfyUI Wiki Workflows
 🌐 Multilingual Support: [中文](README.zh.md) | [Español](README.es.md) | [Français](README.fr.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
@@ -6,7 +8,7 @@ This repository contains all workflow files for [ComfyUI-Wiki.com](https://comfy
 
 ## Getting Started
 
-After downloading corresponding models, drag them into ComfyUI to load the workflow. Each workflow file contains a readme.md with model download information.
+After downloading corresponding models, drag the workflow file into ComfyUI to load the workflow. Each workflow file contains a readme.md with model download information.
 
 ### Requirements
 - Have [ComfyUI](https://github.com/comfyanonymous/ComfyUI) installed
